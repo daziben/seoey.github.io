@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 禁止抓取统计与验证用途之外的无意义路径
+Disallow: /cgi-bin/
+
+Sitemap: https://seoey.com/sitemap.xml
